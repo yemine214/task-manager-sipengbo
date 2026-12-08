@@ -1,0 +1,17 @@
+{
+  "name": "task-manager-sipengbo",
+  "version": "1.0.0",
+  "description": "智能任务管理系统（Node.js + Express + Supabase）",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "express": "^4.19.2"
+  }
+}
